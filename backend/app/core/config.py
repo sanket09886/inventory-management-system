@@ -10,7 +10,7 @@ class Settings(BaseSettings):
     database_url: str = Field(
         default="postgresql+psycopg://inventory_user:change_me@localhost:5432/inventory_db"
     )
-    frontend_url: str = "http://localhost:5173"
+    frontend_url: str = "https://inventory-management-system-2op9.vercel.app"
     backend_url: str = "http://localhost:8000"
     api_v1_prefix: str = "/api/v1"
 
